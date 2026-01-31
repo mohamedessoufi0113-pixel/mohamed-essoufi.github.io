@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Essoufi Mohamed | Smart Bac Maroc+</title>
+<meta name="description" content="منصة تعليمية متطورة بحركات جميلة ودروس شاملة للبكالوريا المغربية – عربي / فرنسي">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<style>
+:root{--main:#2563eb;--dark:#0f172a;--light:#f8fafc;--card:#ffffff;--accent:#22c55e}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Cairo',sans-serif;background:var(--light);color:#111;line-height:1.9}
+header{background:linear-gradient(135deg,var(--dark),var(--main));color:#fff;padding:80px 20px;text-align:center}
+header h1{font-size:3rem;margin:0}
+header p{max-width:900px;margin:20px auto;font-size:1.1rem}
+header button{padding:12px 20px;border:none;border-radius:30px;font-weight:800;cursor:pointer;background:#fff;color:var(--dark)}
+nav{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 10px rgba(0,0,0,.08)}
+nav ul{list-style:none;margin:0;padding:14px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+nav a{text-decoration:none;color:var(--dark);font-weight:800;position:relative}
+nav a::after{content:'';position:absolute;bottom:-6px;right:0;width:0;height:3px;background:var(--main);transition:.3s}
+nav a:hover::after{width:100%}
+section{max-width:1400px;margin:auto;padding:80px 20px}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title h2{color:var(--main);font-size:2.4rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:35px}
+.card{background:var(--card);padding:35px;border-radius:25px;box-shadow:0 20px 40px rgba(0,0,0,.08);transition:.4s;position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,var(--main),transparent 60%);opacity:.05;transition:.4s}
+.card:hover::before{top:-20%;left:-20%}
+.card:hover{transform:translateY(-12px) scale(1.02)}
+.card h3{margin-top:0;color:var(--dark)}
+.btn{display:inline-block;margin-top:15px;padding:14px 22px;background:var(--main);color:#fff;border-radius:30px;text-decoration:none;font-weight:800}
+.badge{display:inline-block;background:var(--accent);color:#fff;padding:5px 14px;border-radius:20px;font-size:.85rem}
+.hidden{display:none}
+footer{background:var(--dark);color:#fff;text-align:center;padding:50px}
+iframe{border-radius:15px;margin-top:15px}
+</style>
+<script>
+function toggleLang(){document.querySelectorAll('.ar').forEach(e=>e.classList.toggle('hidden'));document.querySelectorAll('.fr').forEach(e=>e.classList.toggle('hidden'));}
+</script>
+</head>
+<body>
+<header class="animate__animated animate__fadeInDown">
+<button onclick="toggleLang()">AR / FR</button>
+<h1>Essoufi Mohamed – Smart Bac Maroc+</h1>
+<p class="ar">أفضل منصة تعليمية تفاعلية للبكالوريا المغربية، بحركات ممتعة ودروس شاملة ومنظمة لكل الشعب العلمية.</p>
+<p class="fr hidden">La meilleure plateforme éducative interactive pour le Baccalauréat marocain avec animations modernes.</p>
+</header>
+<nav>
+<ul>
+<li><a href="#branches">الشعب</a></li>
+<li><a href="#lessons">الدروس</a></li>
+<li><a href="#web">دروس Web</a></li>
+<li><a href="#exam">الامتحانات</a></li>
+</ul>
+</nav>
+<section id="branches">
+<div class="section-title animate__animated animate__fadeInUp"><h2>الشعب العلمية</h2></div>
+<div class="cards">
+<div class="card animate__animated animate__zoomIn"><h3>علوم رياضية A</h3><span class="badge">SM A</span><p class="ar">رياضيات معمقة + فيزياء</p><p class="fr hidden">Maths avancées + Physique</p></div>
+<div class="card animate__animated animate__zoomIn"><h3>علوم رياضية B</h3><span class="badge">SM B</span><p class="ar">رياضيات + هندسة</p><p class="fr hidden">Maths + Ingénierie</p></div>
+<div class="card animate__animated animate__zoomIn"><h3>علوم فيزيائية</h3><span class="badge">PC</span><p class="ar">فيزياء وكيمياء</p><p class="fr hidden">Physique-Chimie</p></div>
+<div class="card animate__animated animate__zoomIn"><h3>علوم الحياة والأرض</h3><span class="badge">SVT</span><p class="ar">SVT + فيزياء</p><p class="fr hidden">SVT + Physique</p></div>
+</div>
+</section>
+<section id="lessons">
+<div class="section-title"><h2>الدروس الأساسية</h2></div>
+<div class="cards">
+<div class="card"><h3>رياضيات</h3><p class="ar">دوال، تكامل، احتمالات، هندسة</p><p class="fr hidden">Fonctions, intégrales, probabilités</p><a class="btn" href="https://prepbac.com" target="_blank">الدروس</a></div>
+<div class="card"><h3>فيزياء وكيمياء</h3><p class="ar">ميكانيك، كهرباء، تفاعلات</p><p class="fr hidden">Mécanique, électricité, réactions</p></div>
+<div class="card"><h3>SVT</h3><p class="ar">الوراثة، الجيولوجيا</p><p class="fr hidden">Génétique, géologie</p></div>
+</div>
+</section>
+<section id="web">
+<div class="section-title"><h2>دروس البرمجة و الويب</h2><p>مستوحاة ومنظمة اعتمادًا على W3Schools</p></div>
+<div class="cards">
+<div class="card"><h3>HTML</h3><p class="ar">بنية صفحات الويب</p><p class="fr hidden">Structure des pages web</p><a class="btn" href="https://www.w3schools.com/html/" target="_blank">W3Schools</a></div>
+<div class="card"><h3>CSS</h3><p class="ar">التصميم والحركات</p><p class="fr hidden">Design et animations</p><a class="btn" href="https://www.w3schools.com/css/" target="_blank">W3Schools</a></div>
+<div class="card"><h3>JavaScript</h3><p class="ar">التفاعل والذكاء</p><p class="fr hidden">Interactivité et logique</p><a class="btn" href="https://www.w3schools.com/js/" target="_blank">W3Schools</a></div>
+</div>
+</section>
+<section id="exam">
+<div class="section-title"><h2>الامتحانات الوطنية</h2></div>
+<div class="cards">
+<div class="card"><p class="ar">بنك شامل للامتحانات مع التصحيح</p><p class="fr hidden">Banque complète d’examens corrigés</p><a class="btn" href="https://prepbac.com" target="_blank">الدخول</a></div>
+</div>
+</section>
+<footer>
+<p>© 2026 – Essoufi Mohamed | Smart Bac Maroc+</p>
+</footer>
+</body>
+</html>
